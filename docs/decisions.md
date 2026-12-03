@@ -92,7 +92,7 @@ Each entry gives the reason. The owner made these choices on 2026-10-26.
 ## The assets of New Star Soccer
 
 - **The repository holds no file of New Star Soccer.** The licence of the
-  new code is MIT. The art, the sounds, the fonts, and the text of New Star
+  new code is CC BY-NC 4.0. The art, the sounds, the fonts, and the text of New Star
   Soccer belong to New Star Games.
 - **The app reads the assets from the copy of the player.** At the first
   start, the player gives the app a file. The app copies the assets into its

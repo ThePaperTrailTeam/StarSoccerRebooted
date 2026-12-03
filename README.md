@@ -12,7 +12,7 @@ _Native C and SDL3, the career of 4.32, your own copy of the game_
 ![C99](https://img.shields.io/badge/c99-1a1a2e?style=for-the-badge&logo=c&logoColor=ffffff)
 ![SDL3](https://img.shields.io/badge/sdl-3.4-17407a?style=for-the-badge)
 ![SideStore](https://img.shields.io/badge/sidestore-7a4fc4?style=for-the-badge)
-[![MIT licence](https://img.shields.io/badge/mit_licence-3a3f47?style=for-the-badge)](LICENSE)
+[![CC BY-NC licence](https://img.shields.io/badge/cc_by--nc_licence-3a3f47?style=for-the-badge)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/Stiven-Gjekaj/StarSoccerRebooted?style=for-the-badge&label=release&color=16181c)](https://github.com/Stiven-Gjekaj/StarSoccerRebooted/releases/latest)
 [![Ko-fi](https://img.shields.io/badge/ko--fi-support_this_project-f26a1b?style=for-the-badge&logo=ko-fi&logoColor=ffffff)](https://ko-fi.com/stivengjekaj)
 
@@ -208,5 +208,5 @@ here.
 
 ## Licence
 
-The code is under the MIT licence. See [LICENSE](LICENSE). New Star Soccer
+The code is under the CC BY-NC 4.0 licence. You can fork, change, and share it with credit, but not for a commercial purpose. See [LICENSE](LICENSE). New Star Soccer
 and its art, sounds, fonts, and text belong to New Star Games.
